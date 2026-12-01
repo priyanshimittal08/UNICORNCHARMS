@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HueTogether</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Outfit:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas><canvas id="fx"></canvas><canvas id="merge" hidden></canvas>
+<div id="intro"><canvas id="play" aria-hidden="true"></canvas><div class="ic">
+<h1 aria-label="HueTogether"><i style="animation-delay:0.15s" aria-hidden="true">H</i><i style="animation-delay:0.21s" aria-hidden="true">u</i><i style="animation-delay:0.27s" aria-hidden="true">e</i><i style="animation-delay:0.33s" aria-hidden="true">T</i><i style="animation-delay:0.39s" aria-hidden="true">o</i><i style="animation-delay:0.45s" aria-hidden="true">g</i><i style="animation-delay:0.51s" aria-hidden="true">e</i><i style="animation-delay:0.57s" aria-hidden="true">t</i><i style="animation-delay:0.63s" aria-hidden="true">h</i><i style="animation-delay:0.69s" aria-hidden="true">e</i><i style="animation-delay:0.75s" aria-hidden="true">r</i></h1>
+<p class="tag2">Two tastes, one creation.<br>Drag one colour into another.</p>
+<div id="mixed" role="status"></div>
+<button class="go" id="enter">Start blending →</button></div></div>
+<div class="wrap">
+<header><button class="logo" id="replay" aria-label="HueTogether, back to the start screen">HueTogether</button><div class="tools"><button id="bSfx" aria-pressed="true">🔊 Sound</button><button id="bMus" aria-pressed="false">🎵 Music off</button></div></header>
+<div class="hero"><h1>Two people. Six colours.<br><span>One wallpaper.</span></h1><p>Each of you picks 3 colours that represent you. HueTogether blends them into a shared palette and wallpaper.</p></div>
+<div class="duo" id="duo"></div>
+<div class="blendwrap"><button class="go" id="blend">✨ Blend our colours</button></div>
+<section id="result"><div class="center"><h2>Your blend</h2><p>Each pair of colours mixes into a new one.</p></div>
+<div class="formula" id="formula"></div>
+<input type="range" id="ratio" min="10" max="90" value="50" aria-label="Blend balance"><div class="ends"><span id="e0"></span><span>Balance</span><span id="e1"></span></div>
+<div class="pal" id="pal"></div></section>
+<section id="studio"><div class="center"><h2>Wallpaper studio</h2><p>Choose a style. Tap the preview to see it full screen.</p></div>
+<div class="studio"><div class="view" id="view"><div class="frame" id="frame"><canvas id="wall" tabindex="0" role="button" aria-label="Wallpaper preview, open full screen"></canvas></div></div>
+<div class="card"><span class="label">Style</span><div class="styles" id="styles"></div>
+<span class="label">Size</span><div class="line" id="shapes"></div>
+<label class="label">Grain texture<input type="range" id="grain" min="0" max="100"></label>
+<div class="line"><button class="opt" id="names" aria-pressed="true">✍️ Show names</button><button id="new">🎲 New design</button></div>
+<button class="go" id="png">⬇ Download wallpaper</button></div></div></section>
+</div>
+<div id="full" hidden></div><div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
